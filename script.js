@@ -127,7 +127,7 @@ form.addEventListener('submit', (event) => {
 
   // لو كله تمام نعرض رسالة النجاح ونفضّي الفورم
   const name = document.getElementById('name').value.trim();
-  successMsg.textContent = `وصلنا طلبك يا ${name.split(' ')[0]}، هنكلمك خلال ساعة. شكرًا!`;
+  successMsg.textContent = `شكرًا يا ${name.split(' ')[0]} — ده نموذج تجريبي: الطلب اتعرض على الشاشة بس، ومفيش بيانات اتبعتت ولا اتحفظت.`;
   successMsg.hidden = false;
   form.reset();
   Object.keys(rules).forEach(id => {
